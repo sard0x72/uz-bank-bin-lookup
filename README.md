@@ -79,6 +79,7 @@ Coverage here is poor: almost no bank publishes its `5614` prefix.
 
 | BIN | Bank | Status | Confidence |
 |---|---|---|---|
-| `56146803` | GARANT BANK _(ex Savdogar Bank)_ | active | **unverified** |
-| `56146810` | UNIVERSALBANK | active | verified |
-| `56146822` | KAPITALBANK | active | **unverified** |
+| `56146803` | GARANT BANK _(ex Savdogar Bank)_ | active | verified |
+| `56146810` | UNIVERSAL BANK | active | verified |
+| `56146822` | KAPITAL BANK | active | verified |
+| `56146818` | Hamkor Bank | active | verified

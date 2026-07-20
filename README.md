@@ -23,12 +23,12 @@ by the digits immediately after.
 UZCARD - 8600 range
   8 6 0 0 5 5 | 12 3456 7890
   └──┬──┘ └┬┘
-  scheme  bank                    860055 = Asia Alliance Bank
+  UZCARD  bank                    860055 = Asia Alliance Bank
 
 HUMO - 9860 range
   9 8 6 0 0 9 | 12 3456 7890
   └──┬──┘ └┬┘
-  scheme  bank                    986009 = Asia Alliance Bank
+    HUMO  bank                    986009 = Asia Alliance Bank
 
 UZCARD - 5614 range (8-digit BIN)
   5 6 1 4 6 8 | 1 0 | 1234 5678

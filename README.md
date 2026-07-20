@@ -21,8 +21,8 @@ by the digits immediately after.
 
 ```
 9 8 6 0 0 9 | 1234 5678 90        5 6 1 4 6 8 | 1 0 | 1234 5678
-└───┬──┘└┬┘                       └────┬────┘ └┬┘
-  scheme bank                        UZCARD   bank
+└───┬──┘└┬┘                       └────┬────┘   └┬┘
+  scheme bank                        UZCARD     bank
 ```
 
 The `860` in both domestic prefixes is Uzbekistan's ISO country code, but it sits in a

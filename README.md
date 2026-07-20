@@ -129,15 +129,6 @@ fabricated number rather than a real account.
 | `860056` / `986028` | Hi-Tech Bank | Licence revoked Oct 2022, bankrupt 2023 |
 | `986040` | Yangi Bank | Licence revoked (charter capital) |
 
-### Known gaps
-
-- Unassigned or unknown HUMO prefixes remain within `986000`–`986099`
-- ~30 gaps inside the observed `860002`–`860060` UZCARD span
-- `5614` coverage is 4 of ~30 banks
-- `860043` / `986030` (Saderat Bank) is unverified — not on HUMO's current member list
-
-Do not infer a bank from an adjacent BIN. Adjacency carries no meaning.
-
 ## Validation
 
 Uzbek PANs are Luhn-checked. Validate before lookup to catch transcription errors:
@@ -154,21 +145,22 @@ def luhn_ok(pan: str) -> bool:
 - `uz_card_bin_lookup.csv` — `bin, scheme, bank, former_name, status, note, source`
 - `uz_card_bin_lookup.json` — same data as JSON
 
-## Sources
+## Contributing
 
-- [bincheck.io](https://bincheck.io/country/uz) — primary source for 8600/9860 bank-level BINs
-- [HUMO payment system — member banks](https://humocard.uz/ru/card-holders/banks/)
-- [UZCARD scheme rules (PDF)](https://api.uzcard.uz/wp-content/uploads/2024/10/Pravila_PC_UZCARD_ru.pdf)
-- [Universalbank — UZCARD](https://universalbank.uz/ru/cards/uzcard) — source for `56146810`
-- [Central Bank of Uzbekistan](https://cbu.uz/ru/credit-organizations/banks/)
-- Rename and licence coverage: [Gazeta.uz](https://www.gazeta.uz/), [Spot.uz](https://www.spot.uz/)
+**Know a BIN that is not listed here?** This table only grows through people who
+work with these cards day to day.
 
-## Caveat
+- ⭐ **Star the repo** if it saved you time — it helps others find it.
+- 📇 **Submit a BIN.** Open an [issue](https://github.com/sard0x72/uz-bank-bin-lookup/issues)
+  or a pull request with:
+  - the BIN (`8600xx`, `9860xx`, or `561468xx`)
+  - the issuing bank
+  - how you confirmed it
 
-BIN allocations drift — banks merge, licences are revoked, ranges are reassigned. Re-verify
-before relying on any row. This list contains no cardholder data: BINs are issuer prefixes
-printed on every card and are not sensitive.
+`5614` coverage is the weakest part of this list — most banks never publish their
+prefix, so field reports are the only way it gets filled in. Corrections to existing
+rows are just as welcome as new ones.
 
 ## Licence
 
-Public domain (CC0). Compiled from public sources.
+Free for public use.

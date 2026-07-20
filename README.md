@@ -21,12 +21,12 @@ by the digits immediately after.
 
 ```
 UZCARD - 8600 range
-  8 6 0 0 5 5 | 1234 5678 90
+  8 6 0 0 5 5 | 12 3456 7890
   └──┬──┘ └┬┘
   scheme  bank                    860055 = Asia Alliance Bank
 
 HUMO - 9860 range
-  9 8 6 0 0 9 | 1234 5678 90
+  9 8 6 0 0 9 | 12 3456 7890
   └──┬──┘ └┬┘
   scheme  bank                    986009 = Asia Alliance Bank
 
@@ -156,6 +156,7 @@ work with these cards day to day.
   - the BIN (`8600xx`, `9860xx`, or `561468xx`)
   - the issuing bank
   - how you confirmed it
+  - Or just write me
 
 `5614` coverage is the weakest part of this list — most banks never publish their
 prefix, so field reports are the only way it gets filled in. Corrections to existing

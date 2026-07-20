@@ -1,0 +1,623 @@
+[
+ {
+  "bin": "986001",
+  "scheme": "HUMO",
+  "bank": "IPOTEKA BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986002",
+  "scheme": "HUMO",
+  "bank": "O'ZSANOATQURILISH BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986003",
+  "scheme": "HUMO",
+  "bank": "AGROBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986004",
+  "scheme": "HUMO",
+  "bank": "ASAKA BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986006",
+  "scheme": "HUMO",
+  "bank": "BUSINESS DEVELOPMENT BANK (BRB)",
+  "former_name": "Qishloq Qurilish Bank",
+  "status": "active",
+  "note": "transformed Sep 2023, PP-292",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986008",
+  "scheme": "HUMO",
+  "bank": "XALQ BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986009",
+  "scheme": "HUMO",
+  "bank": "ASIA ALLIANCE BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986010",
+  "scheme": "HUMO",
+  "bank": "KAPITAL BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986012",
+  "scheme": "HUMO",
+  "bank": "NBU",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986013",
+  "scheme": "HUMO",
+  "bank": "MIKROKREDITBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986014",
+  "scheme": "HUMO",
+  "bank": "GARANT BANK",
+  "former_name": "Savdogar Bank",
+  "status": "active",
+  "note": "renamed 2022",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986015",
+  "scheme": "HUMO",
+  "bank": "TURON BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986016",
+  "scheme": "HUMO",
+  "bank": "HAMKOR BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986017",
+  "scheme": "HUMO",
+  "bank": "IPAK YO'LI BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986018",
+  "scheme": "HUMO",
+  "bank": "TRASTBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986019",
+  "scheme": "HUMO",
+  "bank": "ALOQABANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986020",
+  "scheme": "HUMO",
+  "bank": "UZKDB BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986021",
+  "scheme": "HUMO",
+  "bank": "TURKISTON BANK",
+  "former_name": "",
+  "status": "REVOKED",
+  "note": "licence revoked Oct 2022, liquidated",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986023",
+  "scheme": "HUMO",
+  "bank": "UNIVERSALBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986024",
+  "scheme": "HUMO",
+  "bank": "OCTOBANK",
+  "former_name": "Ravnaq Bank",
+  "status": "active",
+  "note": "renamed Aug 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986025",
+  "scheme": "HUMO",
+  "bank": "DAVR BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986026",
+  "scheme": "HUMO",
+  "bank": "INFIN BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986027",
+  "scheme": "HUMO",
+  "bank": "ORIENT-FINANS BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986028",
+  "scheme": "HUMO",
+  "bank": "HI-TECH BANK",
+  "former_name": "",
+  "status": "REVOKED",
+  "note": "licence revoked Oct 2022, bankrupt 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986029",
+  "scheme": "HUMO",
+  "bank": "ZIRAAT BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986030",
+  "scheme": "HUMO",
+  "bank": "SADERAT BANK",
+  "former_name": "",
+  "status": "UNVERIFIED",
+  "note": "not on current HUMO member list",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986031",
+  "scheme": "HUMO",
+  "bank": "AVO BANK",
+  "former_name": "Uzagroexportbank",
+  "status": "active",
+  "note": "renamed Aug 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986032",
+  "scheme": "HUMO",
+  "bank": "MADAD INVEST BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986033",
+  "scheme": "HUMO",
+  "bank": "POYTAXT BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986034",
+  "scheme": "HUMO",
+  "bank": "TENGE BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986035",
+  "scheme": "HUMO",
+  "bank": "TBC BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986036",
+  "scheme": "HUMO",
+  "bank": "UZUM BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986037",
+  "scheme": "HUMO",
+  "bank": "OPEN BANK",
+  "former_name": "Smart Bank",
+  "status": "active",
+  "note": "renamed 2025",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986038",
+  "scheme": "HUMO",
+  "bank": "HAYOT BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "registered Mar 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986039",
+  "scheme": "HUMO",
+  "bank": "APEX BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "registered Mar 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986040",
+  "scheme": "HUMO",
+  "bank": "YANGI BANK",
+  "former_name": "",
+  "status": "REVOKED",
+  "note": "licence revoked (charter capital)",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "986060",
+  "scheme": "HUMO",
+  "bank": "ANORBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860002",
+  "scheme": "UZCARD",
+  "bank": "NBU",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860003",
+  "scheme": "UZCARD",
+  "bank": "O'ZSANOATQURILISH BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860004",
+  "scheme": "UZCARD",
+  "bank": "AGROBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860005",
+  "scheme": "UZCARD",
+  "bank": "MIKROKREDITBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860006",
+  "scheme": "UZCARD",
+  "bank": "XALQ BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860008",
+  "scheme": "UZCARD",
+  "bank": "GARANT BANK",
+  "former_name": "Savdogar Bank",
+  "status": "active",
+  "note": "renamed 2022",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860009",
+  "scheme": "UZCARD",
+  "bank": "BUSINESS DEVELOPMENT BANK (BRB)",
+  "former_name": "Qishloq Qurilish Bank",
+  "status": "active",
+  "note": "transformed Sep 2023, PP-292",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860011",
+  "scheme": "UZCARD",
+  "bank": "TURON BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860012",
+  "scheme": "UZCARD",
+  "bank": "HAMKOR BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860013",
+  "scheme": "UZCARD",
+  "bank": "ASAKA BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860014",
+  "scheme": "UZCARD",
+  "bank": "IPAK YO'LI BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860020",
+  "scheme": "UZCARD",
+  "bank": "ZIRAAT BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860030",
+  "scheme": "UZCARD",
+  "bank": "TRASTBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860031",
+  "scheme": "UZCARD",
+  "bank": "ALOQABANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860033",
+  "scheme": "UZCARD",
+  "bank": "IPOTEKA BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860034",
+  "scheme": "UZCARD",
+  "bank": "UZKDB BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860038",
+  "scheme": "UZCARD",
+  "bank": "TURKISTON BANK",
+  "former_name": "",
+  "status": "REVOKED",
+  "note": "licence revoked Oct 2022, liquidated",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860043",
+  "scheme": "UZCARD",
+  "bank": "SADERAT BANK",
+  "former_name": "",
+  "status": "UNVERIFIED",
+  "note": "not on current HUMO member list",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860048",
+  "scheme": "UZCARD",
+  "bank": "UNIVERSALBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860049",
+  "scheme": "UZCARD",
+  "bank": "KAPITAL BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860050",
+  "scheme": "UZCARD",
+  "bank": "OCTOBANK",
+  "former_name": "Ravnaq Bank",
+  "status": "active",
+  "note": "renamed Aug 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860051",
+  "scheme": "UZCARD",
+  "bank": "DAVR BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860053",
+  "scheme": "UZCARD",
+  "bank": "INFIN BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860055",
+  "scheme": "UZCARD",
+  "bank": "ASIA ALLIANCE BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860056",
+  "scheme": "UZCARD",
+  "bank": "HI-TECH BANK",
+  "former_name": "",
+  "status": "REVOKED",
+  "note": "licence revoked Oct 2022, bankrupt 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860057",
+  "scheme": "UZCARD",
+  "bank": "ORIENT-FINANS BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860058",
+  "scheme": "UZCARD",
+  "bank": "MADAD INVEST BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860059",
+  "scheme": "UZCARD",
+  "bank": "AVO BANK",
+  "former_name": "Uzagroexportbank",
+  "status": "active",
+  "note": "renamed Aug 2023",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "860060",
+  "scheme": "UZCARD",
+  "bank": "POYTAXT BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "",
+  "source": "bincheck.io (cross-checked)"
+ },
+ {
+  "bin": "56146803",
+  "scheme": "UZCARD-5614",
+  "bank": "GARANT BANK",
+  "former_name": "Savdogar Bank",
+  "status": "active",
+  "note": "8-digit BIN",
+  "source": "UNVERIFIED - user-supplied; no public source found"
+ },
+ {
+  "bin": "56146810",
+  "scheme": "UZCARD-5614",
+  "bank": "UNIVERSALBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "8-digit BIN",
+  "source": "VERIFIED - universalbank.uz, stated in RU/EN/UZ"
+ },
+ {
+  "bin": "56146822",
+  "scheme": "UZCARD-5614",
+  "bank": "KAPITALBANK",
+  "former_name": "",
+  "status": "active",
+  "note": "8-digit BIN",
+  "source": "UNVERIFIED - user-supplied; no public source found"
+ }
+]

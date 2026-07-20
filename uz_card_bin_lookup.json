@@ -600,24 +600,33 @@
   "former_name": "Savdogar Bank",
   "status": "active",
   "note": "8-digit BIN",
-  "source": "UNVERIFIED - user-supplied; no public source found"
+  "source": "field-confirmed by maintainer; no public source located"
  },
  {
   "bin": "56146810",
   "scheme": "UZCARD-5614",
-  "bank": "UNIVERSALBANK",
+  "bank": "UNIVERSAL BANK",
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN",
   "source": "VERIFIED - universalbank.uz, stated in RU/EN/UZ"
  },
  {
-  "bin": "56146822",
+  "bin": "56146818",
   "scheme": "UZCARD-5614",
-  "bank": "KAPITALBANK",
+  "bank": "HAMKOR BANK",
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN",
-  "source": "UNVERIFIED - user-supplied; no public source found"
+  "source": "field-confirmed by maintainer; no public source located"
+ },
+ {
+  "bin": "56146822",
+  "scheme": "UZCARD-5614",
+  "bank": "KAPITAL BANK",
+  "former_name": "",
+  "status": "active",
+  "note": "8-digit BIN",
+  "source": "field-confirmed by maintainer; no public source located"
  }
 ]

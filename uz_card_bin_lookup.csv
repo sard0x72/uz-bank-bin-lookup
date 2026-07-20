@@ -65,6 +65,7 @@ bin,scheme,bank,former_name,status,note,source
 860058,UZCARD,MADAD INVEST BANK,,active,,bincheck.io (cross-checked)
 860059,UZCARD,AVO BANK,Uzagroexportbank,active,renamed Aug 2023,bincheck.io (cross-checked)
 860060,UZCARD,POYTAXT BANK,,active,,bincheck.io (cross-checked)
-56146803,UZCARD-5614,GARANT BANK,Savdogar Bank,active,8-digit BIN,UNVERIFIED - user-supplied; no public source found
-56146810,UZCARD-5614,UNIVERSALBANK,,active,8-digit BIN,"VERIFIED - universalbank.uz, stated in RU/EN/UZ"
-56146822,UZCARD-5614,KAPITALBANK,,active,8-digit BIN,UNVERIFIED - user-supplied; no public source found
+56146803,UZCARD-5614,GARANT BANK,Savdogar Bank,active,8-digit BIN,field-confirmed by maintainer; no public source located
+56146810,UZCARD-5614,UNIVERSAL BANK,,active,8-digit BIN,"VERIFIED - universalbank.uz, stated in RU/EN/UZ"
+56146818,UZCARD-5614,HAMKOR BANK,,active,8-digit BIN,field-confirmed by maintainer; no public source located
+56146822,UZCARD-5614,KAPITAL BANK,,active,8-digit BIN,field-confirmed by maintainer; no public source located

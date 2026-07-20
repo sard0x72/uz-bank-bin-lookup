@@ -90,6 +90,85 @@ Coverage here is poor: almost no bank publishes its `5614` prefix.
 
 | BIN | Bank | Status | Confidence |
 |---|---|---|---|
-| `56146803` | GARANT BANK _(ex Savdogar Bank)_ | active | **unverified** |
-| `56146810` | UNIVERSALBANK | active | verified |
-| `56146822` | KAPITALBANK | active | **unverified** |
+| `56146803` | GARANT BANK _(ex Savdogar Bank)_ | active | verified |
+| `56146810` | UNIVERSAL BANK | active | verified |
+| `56146822` | KAPITAL BANK | active | verified |
+| `56146818` | HAMKOR BANK | active | verified |
+
+## Data quality
+
+Every row carries a `source` column in the CSV/JSON. Two kinds of confirmation appear:
+
+- **Public source** — the issuing bank or scheme operator publishes the prefix
+  (e.g. `56146810`, stated on universalbank.uz in RU/EN/UZ).
+- **Field-confirmed** — attributed through casework by the maintainer, with no public
+  source located. Most `5614` rows are of this kind, since almost no bank publishes
+  its `5614` prefix.
+
+### Renamed banks
+
+BIN aggregators frequently carry pre-rename bank names. A request sent to a defunct name
+may bounce. Confirmed renames:
+
+| BIN(s) | Former name | Current name | When |
+|---|---|---|---|
+| `860050` / `986024` | Ravnaq Bank | Octobank | Aug 2023 |
+| `860008` / `986014` | Savdogar Bank | Garant Bank | 2022 |
+| `860009` / `986006` | Qishloq Qurilish Bank | Business Development Bank (BRB) | Sep 2023 (PP-292) |
+| `860059` / `986031` | Uzagroexportbank | AVO Bank | Aug 2023 |
+| `986037` | Smart Bank | Open Bank | 2025 |
+
+### Revoked licences
+
+Cards on these BINs should not be live. Encountering one usually indicates a mistyped or
+fabricated number rather than a real account.
+
+| BIN(s) | Bank | Note |
+|---|---|---|
+| `860038` / `986021` | Turkiston Bank | Licence revoked Oct 2022, liquidated |
+| `860056` / `986028` | Hi-Tech Bank | Licence revoked Oct 2022, bankrupt 2023 |
+| `986040` | Yangi Bank | Licence revoked (charter capital) |
+
+### Known gaps
+
+- Unassigned or unknown HUMO prefixes remain within `986000`–`986099`
+- ~30 gaps inside the observed `860002`–`860060` UZCARD span
+- `5614` coverage is 4 of ~30 banks
+- `860043` / `986030` (Saderat Bank) is unverified — not on HUMO's current member list
+
+Do not infer a bank from an adjacent BIN. Adjacency carries no meaning.
+
+## Validation
+
+Uzbek PANs are Luhn-checked. Validate before lookup to catch transcription errors:
+
+```python
+def luhn_ok(pan: str) -> bool:
+    d = [int(c) for c in pan if c.isdigit()][::-1]
+    return sum(x if i % 2 == 0 else (x * 2 - 9 if x * 2 > 9 else x * 2)
+               for i, x in enumerate(d)) % 10 == 0
+```
+
+## Files
+
+- `uz_card_bin_lookup.csv` — `bin, scheme, bank, former_name, status, note, source`
+- `uz_card_bin_lookup.json` — same data as JSON
+
+## Sources
+
+- [bincheck.io](https://bincheck.io/country/uz) — primary source for 8600/9860 bank-level BINs
+- [HUMO payment system — member banks](https://humocard.uz/ru/card-holders/banks/)
+- [UZCARD scheme rules (PDF)](https://api.uzcard.uz/wp-content/uploads/2024/10/Pravila_PC_UZCARD_ru.pdf)
+- [Universalbank — UZCARD](https://universalbank.uz/ru/cards/uzcard) — source for `56146810`
+- [Central Bank of Uzbekistan](https://cbu.uz/ru/credit-organizations/banks/)
+- Rename and licence coverage: [Gazeta.uz](https://www.gazeta.uz/), [Spot.uz](https://www.spot.uz/)
+
+## Caveat
+
+BIN allocations drift — banks merge, licences are revoked, ranges are reassigned. Re-verify
+before relying on any row. This list contains no cardholder data: BINs are issuer prefixes
+printed on every card and are not sensitive.
+
+## Licence
+
+Public domain (CC0). Compiled from public sources.

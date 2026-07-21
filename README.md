@@ -94,6 +94,7 @@ Coverage here is poor: almost no bank publishes its `5614` prefix.
 | `56146810` | UNIVERSAL BANK | active | verified |
 | `56146822` | KAPITAL BANK | active | verified |
 | `56146818` | HAMKOR BANK | active | verified |
+| `56146867` | TENGE BANK | active | unverified |
 
 ## Data quality
 

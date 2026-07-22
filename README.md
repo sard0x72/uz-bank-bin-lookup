@@ -95,7 +95,7 @@ Coverage here is poor: almost no bank publishes its `5614` prefix.
 | `5614 6822` | KAPITAL BANK | active | verified |
 | `5614 6818` | HAMKOR BANK | active | verified |
 | `5614 6867` | TENGE BANK | active | unverified |
-| `5614 6837` | APEX BANK | active | verified | 
+| `5614 6837` | APEX BANK | active | unverified | 
 
 ## Data quality
 

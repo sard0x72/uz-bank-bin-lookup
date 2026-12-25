@@ -91,10 +91,10 @@ bin,scheme,bank,former_name,status,note,source,confidence
 56146821,UZCARD-5614,IPAK YO'LI BANK,,active,8-digit BIN; primary code,"ipakyulibank.uz notice, 23 Sep 2024; bank BIN directory, scribd.com/document/913851443",verified
 56146822,UZCARD-5614,KAPITAL BANK,,active,8-digit BIN; primary code,"field-confirmed by maintainer; bank BIN directory, scribd.com/document/913851443",verified
 56146823,UZCARD-5614,OCTOBANK,Ravnaq Bank,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
-56146824,UZCARD-5614,TRASTBANK,,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
+56146824,UZCARD-5614,TRASTBANK,,active,8-digit BIN; primary code,"bank-labelled public Telegram post; bank BIN directory, scribd.com/document/913851443",verified
 56146825,UZCARD-5614,UZKDB BANK,,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146826,UZCARD-5614,ASIA ALLIANCE BANK,,active,8-digit BIN; additional code,"bank-labelled public Telegram post; bank BIN directory, scribd.com/document/913851443",verified
-56146827,UZCARD-5614,MIKROKREDITBANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
+56146827,UZCARD-5614,MIKROKREDITBANK,,active,8-digit BIN; additional code,"bank-labelled public Telegram posts; bank BIN directory, scribd.com/document/913851443",verified
 56146828,UZCARD-5614,BUSINESS DEVELOPMENT BANK (BRB),Qishloq Qurilish Bank,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146829,UZCARD-5614,ORIENT-FINANS BANK,,active,8-digit BIN; primary code,"bank-labelled public Telegram post; bank BIN directory, scribd.com/document/913851443",verified
 56146830,UZCARD-5614,ASAKA BANK,,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
@@ -106,19 +106,19 @@ bin,scheme,bank,former_name,status,note,source,confidence
 56146836,UZCARD-5614,UZUM BANK,,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146837,UZCARD-5614,APEX BANK,,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146838,UZCARD-5614,AGROBANK,,active,8-digit BIN; additional code,"bank-labelled public Telegram posts; bank BIN directory, scribd.com/document/913851443",verified
-56146840,UZCARD-5614,UNIVERSALBANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
+56146840,UZCARD-5614,UNIVERSALBANK,,active,8-digit BIN; additional code,"bank-labelled sample data in a public payment SDK; bank BIN directory, scribd.com/document/913851443",verified
 56146841,UZCARD-5614,MIKROKREDITBANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146846,UZCARD-5614,NBU,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146851,UZCARD-5614,BUSINESS DEVELOPMENT BANK (BRB),Qishloq Qurilish Bank,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146854,UZCARD-5614,ASAKA BANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146858,UZCARD-5614,IPOTEKA BANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146861,UZCARD-5614,DAVR BANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
-56146868,UZCARD-5614,TBC BANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
+56146868,UZCARD-5614,TBC BANK,,active,8-digit BIN; additional code,"bank-labelled public Telegram posts; bank BIN directory, scribd.com/document/913851443",verified
 56146871,UZCARD-5614,APEX BANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146873,UZCARD-5614,OPEN BANK,Smart Bank,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146877,UZCARD-5614,HAYOT BANK,,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146885,UZCARD-5614,TURON BANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
 56146886,UZCARD-5614,OPEN BANK,Smart Bank,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
-56146887,UZCARD-5614,ALOQABANK,,active,8-digit BIN; primary code,"bank BIN directory, scribd.com/document/913851443",single-source
+56146887,UZCARD-5614,ALOQABANK,,active,8-digit BIN; primary code,"bank-labelled card in a public GitHub project; bank BIN directory, scribd.com/document/913851443",verified
 56146888,UZCARD-5614,HAYOT BANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
-56146889,UZCARD-5614,ALOQABANK,,active,8-digit BIN; additional code,"bank BIN directory, scribd.com/document/913851443",single-source
+56146889,UZCARD-5614,ALOQABANK,,active,8-digit BIN; additional code,"bank-labelled public Telegram post; bank BIN directory, scribd.com/document/913851443",verified

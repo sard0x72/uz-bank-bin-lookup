@@ -87,13 +87,13 @@ range but `10` on the 5614 range. You cannot convert between them. A bank can al
 
 ## Lookup table — UZCARD 5614 (8-digit BINs)
 
-54 codes across 34 banks. ✅ = confirmed by a second source (13 codes); the rest come from
+54 codes across 34 banks. ✅ = confirmed by a second source (19 codes); the rest come from
 one published directory. The first code listed is the bank's primary one.
 
 | Bank | `5614 68xx` codes |
 |---|---|
 | AGROBANK | `5614 6801`, `5614 6838` ✅ |
-| ALOQABANK | `5614 6887`, `5614 6889` |
+| ALOQABANK | `5614 6887` ✅, `5614 6889` ✅ |
 | ANORBANK | `5614 6835` ✅ |
 | APEX BANK | `5614 6837`, `5614 6871` |
 | ASAKA BANK | `5614 6830`, `5614 6854` |
@@ -109,7 +109,7 @@ one published directory. The first code listed is the bank's primary one.
 | IPOTEKA BANK | `5614 6812` ✅, `5614 6858` |
 | KAPITAL BANK | `5614 6822` ✅ |
 | MADAD INVEST BANK | `5614 6832` |
-| MIKROKREDITBANK | `5614 6813`, `5614 6827`, `5614 6841` |
+| MIKROKREDITBANK | `5614 6813`, `5614 6827` ✅, `5614 6841` |
 | NBU | `5614 6814` ✅, `5614 6819`, `5614 6846` |
 | O'ZSANOATQURILISH BANK | `5614 6816` ✅ |
 | OCTOBANK _(ex Ravnaq Bank)_ | `5614 6815`, `5614 6823` |
@@ -117,15 +117,18 @@ one published directory. The first code listed is the bank's primary one.
 | ORIENT-FINANS BANK | `5614 6829` ✅ |
 | POYTAXT BANK | `5614 6808` |
 | SADERAT BANK | `5614 6811` |
-| TBC BANK | `5614 6834`, `5614 6868` |
+| TBC BANK | `5614 6834`, `5614 6868` ✅ |
 | TENGE BANK | `5614 6817` |
-| TRASTBANK | `5614 6824` |
+| TRASTBANK | `5614 6824` ✅ |
 | TURON BANK | `5614 6807`, `5614 6885` |
-| UNIVERSALBANK | `5614 6810` ✅, `5614 6840` |
+| UNIVERSALBANK | `5614 6810` ✅, `5614 6840` ✅ |
 | UZKDB BANK | `5614 6825` |
 | UZUM BANK | `5614 6836` |
 | XALQ BANK | `5614 6802`, `5614 6820` ✅ |
 | ZIRAAT BANK | `5614 6806` |
+
+**Unidentified codes:** `56146847`, `56146848` and `56146849` appear on real cards in public
+posts, but no source names their bank. If you know, please open an issue.
 
 ## Data quality
 

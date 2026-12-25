@@ -926,8 +926,8 @@
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN; primary code",
-  "source": "bank BIN directory, scribd.com/document/913851443",
-  "confidence": "single-source"
+  "source": "bank-labelled public Telegram post; bank BIN directory, scribd.com/document/913851443",
+  "confidence": "verified"
  },
  {
   "bin": "56146825",
@@ -956,8 +956,8 @@
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN; additional code",
-  "source": "bank BIN directory, scribd.com/document/913851443",
-  "confidence": "single-source"
+  "source": "bank-labelled public Telegram posts; bank BIN directory, scribd.com/document/913851443",
+  "confidence": "verified"
  },
  {
   "bin": "56146828",
@@ -1076,8 +1076,8 @@
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN; additional code",
-  "source": "bank BIN directory, scribd.com/document/913851443",
-  "confidence": "single-source"
+  "source": "bank-labelled sample data in a public payment SDK; bank BIN directory, scribd.com/document/913851443",
+  "confidence": "verified"
  },
  {
   "bin": "56146841",
@@ -1146,8 +1146,8 @@
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN; additional code",
-  "source": "bank BIN directory, scribd.com/document/913851443",
-  "confidence": "single-source"
+  "source": "bank-labelled public Telegram posts; bank BIN directory, scribd.com/document/913851443",
+  "confidence": "verified"
  },
  {
   "bin": "56146871",
@@ -1206,8 +1206,8 @@
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN; primary code",
-  "source": "bank BIN directory, scribd.com/document/913851443",
-  "confidence": "single-source"
+  "source": "bank-labelled card in a public GitHub project; bank BIN directory, scribd.com/document/913851443",
+  "confidence": "verified"
  },
  {
   "bin": "56146888",
@@ -1226,7 +1226,7 @@
   "former_name": "",
   "status": "active",
   "note": "8-digit BIN; additional code",
-  "source": "bank BIN directory, scribd.com/document/913851443",
-  "confidence": "single-source"
+  "source": "bank-labelled public Telegram post; bank BIN directory, scribd.com/document/913851443",
+  "confidence": "verified"
  }
 ]
